@@ -34,7 +34,7 @@
     "azure-functions-core-tools": "^4.0.5907",
     "azurite": "^3.29.0",
     "minimist": "^1.2.8",
-    "rimraf": "^5.0.0",
+    "rimraf": "^6.1.4",
     "ts-node": "^10.9.2",
     "typescript": "5.2.2"
   }
